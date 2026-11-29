@@ -8,24 +8,12 @@ nav: true
 This is a <strong>now page,</strong> It's a snapshot of what's going on in my life right now. Check out this page on <a href="https://nownownow.com/p/kZlB">nownownow.com</a> by <a href="https://sive.rs/">Derek Sivers</a>
 </p>
 
-*Updated April 25th, 2026*
+*Updated Nov 29th, 2026*
 
-**The past few months:**
-- My dad passed away in January 😔
-- We moved to a new house in February. Enjoying more space and a yard.
+I have been doing photography for years, but we just stepped out to launch a family portrait photography business! Check out 41 + Elm on [Facebook](https://www.facebook.com/41elm) and [Instagram](https://www.instagram.com/41elm/). Learning a lot every week. 
 
-**Focus:**
-- Always working on improving my productivity, making best use of the time.
-- I've had fitness routines come and go over the years, building a routine that sticks.
+Building a fitness routine hasn't been going so well of late, trying to get back on track before the new year.
 
-**Reading:**
-- Just finished *In Praise of Plodders* by Warren Wiersbe
-- Digging through *The Potter's Promise* by Leighton Flowers
+Completing my fourth class at Veritas Baptist College.
 
-**Thinking about:**
-- Orientation, Disorientation, Reorientation
-- How does sharing Christ become more and more part of my life?
-
-**Getting outdoors:**
-- The weather is perfect for camping in North Georgia, want to get at least one more trip in before it gets hot!
-- Enjoying parks around Lake Lanier.
+Enjoying the Chronicles of Narnia series before bed time.
