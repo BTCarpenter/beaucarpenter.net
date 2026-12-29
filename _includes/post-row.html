@@ -1,6 +1,6 @@
 <li>
   <a href="{{ note.url | relative_url }}">
-    {{ note.title | escape }}
     <time datetime="{{ note.date | date: '%F' }}">{{ note.date | date: "%b %-d, %Y" }}</time>
+    <span>{{ note.title | escape }}</span>
   </a>
 </li>

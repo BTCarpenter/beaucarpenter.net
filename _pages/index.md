@@ -25,17 +25,17 @@ links:
     url: mailto:beaucarpenter@hey.com
 ---
 
-# 👋 Hey, I’m Beau.
+# 👋 Hey!
 
-Take a look around, read a [post](/posts), or find me other places online.
+I'm Beau, and you've arrived at my website. Take a look around, read a [post](/posts), or find me other places online 👇
 
 <ul class="rows" role="list" aria-label="Elsewhere online">
 {% for link in page.links %}
-  <li><a href="{{ link.url }}">{{ link.title }}<span aria-hidden="true">↗</span></a></li>
+  <li><a href="{{ link.url }}"><span>{{ link.title }} <span aria-hidden="true">↗</span></span></a></li>
 {% endfor %}
 </ul>
 
-## Latest Writing
+## ✨ Latest Writing
 
 <ul class="rows" role="list">
   {% assign recent_notes = site.notes | sort: "date" | reverse %}
@@ -44,7 +44,7 @@ Take a look around, read a [post](/posts), or find me other places online.
   {% endfor %}
 </ul>
 
-## Email Newsletter
+## 📬 Email Newsletter
 
 I'm fascinated by local church ministry, the Christian life, writing, media, and note-taking. When I post something new, I'll be sure to send you a quick email. Often, I include related links and other tidbits.
 
