@@ -63,26 +63,6 @@ I'm fascinated by local church ministry, the Christian life, writing, media, and
 
 {% include subscribe.html %}
 
-## ✅ Tasks
-
-*Please be patient, I'm still building!* 😌
-
-- 🟥 Re-write link-previews.html in TailwindCSS
-- ✅ Update About Page
-- ✅ Update Footer
-- ✅ Write Uses Page
-- ✅ Re-write styles in TailwindCSS
-- ✅ Dark Mode
-- ✅ Rename Repository
-- ✅ Add colophon to about page
-- ✅ Add email subscribe to post as partial
-- ✅ Update Post listing to include publish date
-- ✅ Add email subscribe to homepage
-- ✅ Update new writing section to show publish date
-- ✅ Draft About Page
-- ✅ Write Now Page
-- ✅ Import posts from hey world
-
 <style>
   .wrapper {
     max-width: 46em;
