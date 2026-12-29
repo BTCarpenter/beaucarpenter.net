@@ -39,16 +39,6 @@ I'm Beau, and you've arrived at my website. Take a look around, read a <a class=
 {% endfor %}
 </ul>
 
-## 📝 Pages
-
-<ul>
-  {% assign navigation = site.pages | where: "nav", true %}
-  {% for page in navigation %}
-  <li>
-    <a href="{{ site.baseurl }}{{ page.url }}">{{ page.title }}</a>
-  </li>
-  {% endfor %}
-</ul>
 ## ✨ Latest Writing
 
 <ul>
