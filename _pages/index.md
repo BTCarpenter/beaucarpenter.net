@@ -12,7 +12,7 @@ links:
     title: Unsplash
     url: https://unsplash.com/btcarpenter
   -
-    title: Book a Photo Session
+    title: 41 + Elm Photography
     url: https://beaucarpenter.pixieset.com/booking/
   - 
     title: Facebook
