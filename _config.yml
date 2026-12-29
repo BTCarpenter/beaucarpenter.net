@@ -1,6 +1,18 @@
 title:               BeauCarpenter.net
 include:             ['_pages']
-exclude:             ['_includes/notes_graph.json']
+exclude:
+  - _includes/notes_graph.json
+  - node_modules
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+  - postcss.config.js
+  - tailwind.config.js
+  - netlify.toml
+  - wrangler.jsonc
+  - README.md
 # You may need to change the base URL depending on your deploy configuration.
 baseurl:             ''
 

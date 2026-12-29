@@ -1,5 +1,11 @@
 # Generated website directory
 _site/
+node_modules/
+vendor/bundle/
+.bundle/
+.wrangler/
+.dev.vars*
+.env*
 
 # Sass cache
 .sass-cache/
