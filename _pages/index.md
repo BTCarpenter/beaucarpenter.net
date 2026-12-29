@@ -11,6 +11,9 @@ links:
   - 
     title: Unsplash
     url: https://unsplash.com/btcarpenter
+  -
+    title: Book a Photo Session
+    url: https://beaucarpenter.pixieset.com/booking/
   - 
     title: Facebook
     url: https://www.facebook.com/beautcarpenter/
