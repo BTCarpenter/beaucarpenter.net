@@ -136,5 +136,7 @@
     });
   }
 
-  document.querySelectorAll('{{ include.wrapperQuerySelector }} a').forEach(setupListeners);
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('{{ include.wrapperQuerySelector }} a:not(.rows a)').forEach(setupListeners);
+  }
 </script>

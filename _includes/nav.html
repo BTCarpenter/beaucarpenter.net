@@ -1,11 +1,9 @@
-<header class="my-12">
-  <a class="font-bold border-b border-gray-300 dark:text-slate-200 hover:border-indigo-500"
-     href="{{ site.baseurl }}/">{{ site.title }}</a>
-  <nav aria-label="Pages" class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm text-slate-600 dark:text-slate-300">
+<header class="masthead">
+  <a class="site-name" href="{{ site.baseurl }}/">{{ site.title }}</a>
+  <nav aria-label="Pages">
     {% assign navigation = site.pages | where: "nav", true %}
     {% for item in navigation %}
-      <a class="py-1 hover:underline underline-offset-4{% if page.url == item.url %} font-semibold underline{% endif %}"
-         href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
     {% endfor %}
   </nav>
 </header>
